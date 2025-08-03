@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block head %}
+<title>Task Master</title>
+{% endblock %}
+
+
+
+{% block body %} 
+
+<div class="Master">
+    <h1>Update Master</h1>
+
+ 
+
+    <div class="form">
+        <form method="POST" action="/update/{{task.id}}">
+            <input type="text" name="content" value="{{task.content}}"/>
+            <input type="submit" value="Update"/>
+        </form>
+
+    </div>
+</div>
+
+{% endblock %} 
